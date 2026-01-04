@@ -1,0 +1,59 @@
+body {
+	margin: 0;
+	font-family: Arial;
+}
+
+#header {
+	background: black;
+	color: white;
+	padding: 10px;
+}
+
+#nav a {
+	collor:white;
+	margin-right:10px;
+	text-decoraton; none;
+}
+
+#nav a:hover {
+	collor:  yellow;
+}
+
+#hero {
+	padding: 50px;
+	text-allign: center;
+}
+
+button:hover {
+	background: black;
+	color: white;
+}
+
+#about {
+	padding: 30px;
+}
+
+#about;hover {
+	background: #ddd;
+}
+
+#contact a {
+	margin: 20px;
+	display: inline-block:
+}
+
+#contact a:hover {
+	color: red;
+}
+
+h1:hover {
+	color: yellow;
+}
+
+@media (max-width; 600px) {
+	#nav a {
+		display: block;
+		margin: 5px 0;
+		
+	}
+}
